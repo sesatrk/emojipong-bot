@@ -1,4 +1,5 @@
 # Emoji Pong Bot
+https://github.com/user-attachments/assets/521b32a4-653b-4a21-8dde-264f74a37031
 
 You should do these to use this bot.
 
